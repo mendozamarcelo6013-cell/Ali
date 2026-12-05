@@ -34,11 +34,11 @@
 <p>También entiendo que necesitas tomar tu propia decisión. No tienes que responder ahora; si prefieres tener tu espacio, lo voy a respetar.</p>
 <p class="sign">Con cariño, yo ♥</p>
 <hr>
-<div class="closing"><strong>¿Quieres regresar conmigo?</strong><div class="answers"><a class="answer yes" href="https://wa.me/?text=S%C3%AD%2C%20quiero%20regresar%20%E2%9D%A4%EF%B8%8F" target="_blank" rel="noopener noreferrer">Sí, quiero regresar ♥</a><a class="answer no" href="https://wa.me/?text=No%2C%20prefiero%20no%20regresar." target="_blank" rel="noopener noreferrer">No, prefiero no regresar</a></div><small>Si quieres responder, elige el contacto en WhatsApp. No tienes que hacerlo ahora. Cualquiera que sea tu decisión, la voy a respetar.</small></div>
+<div class="closing"><strong>¿Quieres regresar conmigo?</strong><div class="answers"><a class="answer yes" href="https://wa.me/?text=S%C3%AD%2C%20quiero%20regresar%20%E2%9D%A4%EF%B8%8F">Sí, quiero regresar ♥</a><a class="answer no" href="https://wa.me/?text=No%2C%20prefiero%20no%20regresar.">No, prefiero no regresar</a></div><small>Si quieres responder, se abrirá WhatsApp. No tienes que hacerlo ahora. Cualquiera que sea tu decisión, la voy a respetar.</small></div>
 </article>
 </details>
 <footer>Hecho con cariño y sinceridad.</footer>
 </main>
-<script>const d=document.getElementById('carta');d.addEventListener('toggle',()=>{document.body.classList.toggle('open',d.open);document.getElementById('label').textContent=d.open?'Cerrar la carta':'Abrir la carta ♥'});</script>
+<script>const d=document.getElementById('carta');d.addEventListener('toggle',()=>{document.body.classList.toggle('open',d.open);document.getElementById('label').textContent=d.open?'Cerrar la carta':'Abrir la carta ♥'});const phone=location.hash.slice(1);if(/^\d{8,15}$/.test(phone)){document.querySelectorAll('.answer').forEach(a=>{const text=new URL(a.href).searchParams.get('text');a.href='https://wa.me/'+phone+'?text='+encodeURIComponent(text);});}else{document.querySelector('.closing small').textContent='Si quieres responder, elige el contacto en WhatsApp. Cualquiera que sea tu decisión, la voy a respetar.';}</script>
 </body>
 </html>
